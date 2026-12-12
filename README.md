@@ -51,15 +51,15 @@
 		</tr>
 		<tr>
 			<td><img src="images/db-manager.png" title="db-manager" /></td>
-			<td>-</td>
+			<td><img src="images/desktop-pet.png" title="desktop-pet" /></td>
 		</tr>
 		<tr>
 			<td><a href="https://freewu.github.io/db-manager/">db-manager</a></td>
-			<td>-</td>
+			<td><a href="https://freewu.github.io/desktop-pet/">desktop-pet</a></td>
 		</tr>
 		<tr>
 			<td>使用 Wails v2 + React + Vite 开发的RDB客户端书跨平台应用</td>
-			<td>-</td>
+			<td>使用 Pyside 开发的桌面宠物应用，兼容 Codex Pet</td>
 		</tr>
 	</tbody>
 </table>
