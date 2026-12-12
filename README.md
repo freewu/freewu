@@ -42,7 +42,7 @@
 			<td><img src="images/book-manager.png" title="book-manager" /></td>
 		</tr>
 		<tr>
-			<td><a href="https://freewu.github.io/magic-tools/">magic-tools</a></td>
+			<td><a href="https://freewu.github.io/magic-tools/">magic-tools</a> / <a href="https://github.com/freewu/magic-tools-chrome">Chrome</a> / <a href="https://github.com/freewu/magic-tools-vscode">VSCode</a> / <a href="https://github.com/freewu/magic-tools-lite">小程序</a></td>
 			<td><a href="https://freewu.github.io/book-manager/">book-manager</a></td>
 		</tr>
 		<tr>
