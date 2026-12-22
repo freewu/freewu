@@ -34,8 +34,8 @@
 			<td><a href="https://freewu.github.io/cache-manager/">cache-manager</a></td>
 		</tr>
 		<tr>
-			<td>使用 Tuari2 + React + Vite 开发的 HTTP / GraphQL / Websocket / Socket.IO 等类型接口文档 / 测试 / Mock 跨平台应用</td>
-			<td>使用 Tuari2 + Vue3 + Vite 开发的 Redis / Memcache 跨平台客户端应用</td>
+			<td>使用 Tauri 2 + React + Vite 开发的 HTTP / GraphQL / Websocket / Socket.IO 等类型接口文档 / 测试 / Mock 跨平台应用</td>
+			<td>使用 Tauri 2 + Vue3 + Vite 开发的 Redis / Memcache 跨平台客户端应用</td>
 		</tr>
 		<tr>
 			<td><img src="images/magic-tools.png" title="magic-tools" /></td>
@@ -46,7 +46,7 @@
 			<td><a href="https://freewu.github.io/book-manager/">book-manager</a></td>
 		</tr>
 		<tr>
-			<td>使用 Tuari2 + AntDesign 开发的工具集 跨平台应用</td>
+			<td>使用 Tauri 2 + AntDesign 开发的工具集 跨平台应用</td>
 			<td>使用 Wails v2 + React + Vite 开发的本地电子书管理跨平台应用</td>
 		</tr>
 		<tr>
@@ -58,8 +58,32 @@
 			<td><a href="https://freewu.github.io/desktop-pet/">desktop-pet</a></td>
 		</tr>
 		<tr>
-			<td>使用 Wails v2 + React + Vite 开发的RDB客户端书跨平台应用</td>
+			<td>使用 Wails v2 + React + Vite 开发的 RDB 客户端跨平台应用</td>
 			<td>使用 Pyside 开发的桌面宠物应用，兼容 Codex Pet</td>
+		</tr>
+		<tr>
+			<td><img src="images/develop-assistant.png" title="develop-assistant" /></td>
+			<td><img src="images/network-assistant.png" title="network-assistant" /></td>
+		</tr>
+		<tr>
+			<td><a href="https://freewu.github.io/develop-assistant/">develop-assistant</a></td>
+			<td><a href="https://freewu.github.io/network-assistant/">network-assistant</a></td>
+		</tr>
+		<tr>
+			<td>使用 Flutter 开发的开发者工具集：命令速查与开发工具</td>
+			<td>使用 Flutter 开发的网络工程师工具集：离线命令速查与子网计算</td>
+		</tr>
+		<tr>
+			<td><img src="images/perler-beads-assistant.png" title="perler-beads-assistant" /></td>
+			<td></td>
+		</tr>
+		<tr>
+			<td><a href="https://freewu.github.io/perler-beads-assistant/">perler-beads-assistant</a></td>
+			<td></td>
+		</tr>
+		<tr>
+			<td>使用 Flutter 开发的拼豆助手：拼豆图纸生成、拼豆色卡与历史记录</td>
+			<td></td>
 		</tr>
 	</tbody>
 </table>
