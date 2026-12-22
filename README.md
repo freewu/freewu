@@ -87,21 +87,36 @@
   <tbody>
     <tr>
 			<td width="25%"><img src="images/app/daily-poetry.png" width="90%" title="daily-poetry" /></td>
+			<td width="25%"><img src="images/app/develop-assistant.png" width="90%" title="develop-assistant" /></td>
 			<td width="25%"><img src="images/app/engineering-assistant.png" width="90%" title="engineering-assistant" /></td>
 			<td width="25%"><img src="images/app/free-clac.png" width="90%" title="free-clac" /></td>
-			<td width="25%"><img src="images/app/magic-tools.jpg" width="90%" title="magic-tools" /></td>
 		</tr>
 		<tr>
 			<td width="25%"><a href="https://freewu.github.io/daily-poetry/">daily-poetry</a></td>
+			<td width="25%"><a href="https://freewu.github.io/develop-assistant/">develop-assistant</a></td>
 			<td width="25%"><a href="https://freewu.github.io/engineering-assistant/">engineering-assistant</a></td>
 			<td width="25%"><a href="https://freewu.github.io/free-clac/">free-clac</a></td>
-			<td width="25%"><a href="https://tools.bluefrog.vip">magic-tools</a></td>
 		</tr>
 		<tr>
 			<td width="25%">使用 React Native 开发的每日诗词 App</td>
+			<td width="25%">使用 Flutter 开发的开发者工具集：命令速查与开发工具</td>
 			<td width="25%">使用 Flutter 开发的工程人员计算工具集</td>
 			<td width="25%">使用 Flutter 开发的高级科学计算器</td>
+		</tr>
+		<tr>
+			<td width="25%"><img src="images/app/magic-tools.jpg" width="90%" title="magic-tools" /></td>
+			<td width="25%"><img src="images/app/network-assistant.png" width="90%" title="network-assistant" /></td>
+			<td width="25%"><img src="images/app/perler-beads-assistant.png" width="90%" title="perler-beads-assistant" /></td>
+		</tr>
+		<tr>
+			<td width="25%"><a href="https://tools.bluefrog.vip">magic-tools</a></td>
+			<td width="25%"><a href="https://freewu.github.io/network-assistant/">network-assistant</a></td>
+			<td width="25%"><a href="https://freewu.github.io/perler-beads-assistant/">perler-beads-assistant</a></td>
+		</tr>
+		<tr>
 			<td width="25%">使用 Tauri2 + React + TypeScript 开发的工具集桌面应用</td>
+			<td width="25%">使用 Flutter 开发的网络工程师工具集：离线命令速查与子网计算</td>
+			<td width="25%">使用 Flutter 开发的拼豆助手：拼豆图纸生成、拼豆色卡与历史记录</td>
 		</tr>
   </tbody>
 </table>
