@@ -1,3 +1,20 @@
+<h2 align="center">
+  🐾 <a href="https://pet-hub.bluefrog.vip/">Desktop Pet Hub</a> · Codex 桌面宠物汇总索引
+</h2>
+<p align="center">
+  <a href="https://pet-hub.bluefrog.vip/">
+    <img src="images/pet-hub.jpg" width="120" alt="Desktop Pet Hub" title="Desktop Pet Hub" />
+  </a>
+  <br />
+  汇总来自 7 个站点的 <strong>12,000+ 只 Codex 桌面宠物</strong>
+  <br />
+  找宠物 · 预览精灵图 · 打开原页面 · 一键复制 Sprite / 页面地址
+  <br />
+  👉 <a href="https://pet-hub.bluefrog.vip/"><strong>pet-hub.bluefrog.vip</strong></a>
+</p>
+
+---
+
 ### 个人介绍 
 ```
 	19年项目开发经验,可快速掌握各种语言应用于项目开发中
@@ -55,7 +72,7 @@
 		</tr>
 		<tr>
 			<td><a href="https://freewu.github.io/db-manager/">db-manager</a></td>
-			<td><a href="https://freewu.github.io/desktop-pet/">desktop-pet</a></td>
+			<td><a href="https://freewu.github.io/desktop-pet/">desktop-pet</a> / <a href="https://pet-hub.bluefrog.vip/">Desktop Pet Hub</a></td>
 		</tr>
 		<tr>
 			<td>使用 Wails v2 + React + Vite 开发的 RDB 客户端跨平台应用</td>
