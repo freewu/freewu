@@ -159,5 +159,17 @@
 			<td width="25%">使用 Flutter 开发的网络工程师工具集：离线命令速查与子网计算</td>
 			<td width="25%">使用 Flutter 开发的拼豆助手：拼豆图纸生成、拼豆色卡与历史记录</td>
 		</tr>
+		<tr>
+			<td width="25%"><img src="images/app/algorithm-assistant.png" width="90%" title="algorithm-assistant" /></td>
+			<td width="25%"><img src="images/app/media-assistant.png" width="90%" title="media-assistant" /></td>
+		</tr>
+		<tr>
+			<td width="25%"><a href="https://freewu.github.io/algorithm-assistant/">algorithm-assistant</a></td>
+			<td width="25%"><a href="https://freewu.github.io/media-assistant/">media-assistant</a></td>
+		</tr>
+		<tr>
+			<td width="25%">使用 Flutter 开发的算法助手：可交互算法演示与多语言代码模板</td>
+			<td width="25%">使用 Flutter + FFmpeg 开发的影音助手：本地视频、音频、图片处理工具集</td>
+		</tr>
   </tbody>
 </table>
