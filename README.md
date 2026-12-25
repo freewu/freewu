@@ -92,14 +92,26 @@
 		</tr>
 		<tr>
 			<td><img src="images/perler-beads-assistant.png" title="perler-beads-assistant" /></td>
-			<td></td>
+			<td><img src="images/algorithm-assistant.png" title="algorithm-assistant" /></td>
 		</tr>
 		<tr>
 			<td><a href="https://freewu.github.io/perler-beads-assistant/">perler-beads-assistant</a></td>
-			<td></td>
+			<td><a href="https://freewu.github.io/algorithm-assistant/">algorithm-assistant</a></td>
 		</tr>
 		<tr>
 			<td>使用 Flutter 开发的拼豆助手：拼豆图纸生成、拼豆色卡与历史记录</td>
+			<td>使用 Flutter 开发的算法助手：可交互算法演示与多语言代码模板</td>
+		</tr>
+		<tr>
+			<td><img src="images/media-assistant.png" title="media-assistant" /></td>
+			<td></td>
+		</tr>
+		<tr>
+			<td><a href="https://freewu.github.io/media-assistant/">media-assistant</a></td>
+			<td></td>
+		</tr>
+		<tr>
+			<td>使用 Flutter + FFmpeg 开发的影音助手：本地视频、音频、图片处理工具集</td>
 			<td></td>
 		</tr>
 	</tbody>
