@@ -126,50 +126,50 @@
 ### Apps
 <table>
   <tbody>
-    <tr>
-			<td width="25%"><img src="images/app/daily-poetry.png" width="90%" title="daily-poetry" /></td>
-			<td width="25%"><img src="images/app/develop-assistant.png" width="90%" title="develop-assistant" /></td>
-			<td width="25%"><img src="images/app/engineering-assistant.png" width="90%" title="engineering-assistant" /></td>
-			<td width="25%"><img src="images/app/free-clac.png" width="90%" title="free-clac" /></td>
+		<tr>
+			<td width="33%"><img src="images/app/daily-poetry.png" width="90%" title="daily-poetry" /></td>
+			<td width="33%"><img src="images/app/develop-assistant.png" width="90%" title="develop-assistant" /></td>
+			<td width="33%"><img src="images/app/engineering-assistant.png" width="90%" title="engineering-assistant" /></td>
 		</tr>
 		<tr>
-			<td width="25%"><a href="https://freewu.github.io/daily-poetry/">daily-poetry</a></td>
-			<td width="25%"><a href="https://freewu.github.io/develop-assistant/">develop-assistant</a></td>
-			<td width="25%"><a href="https://freewu.github.io/engineering-assistant/">engineering-assistant</a></td>
-			<td width="25%"><a href="https://freewu.github.io/free-clac/">free-clac</a></td>
+			<td width="33%"><a href="https://freewu.github.io/daily-poetry/">daily-poetry</a></td>
+			<td width="33%"><a href="https://freewu.github.io/develop-assistant/">develop-assistant</a></td>
+			<td width="33%"><a href="https://freewu.github.io/engineering-assistant/">engineering-assistant</a></td>
 		</tr>
 		<tr>
-			<td width="25%">使用 React Native 开发的每日诗词 App</td>
-			<td width="25%">使用 Flutter 开发的开发者工具集：命令速查与开发工具</td>
-			<td width="25%">使用 Flutter 开发的工程人员计算工具集</td>
-			<td width="25%">使用 Flutter 开发的高级科学计算器</td>
+			<td width="33%">使用 React Native 开发的每日诗词 App</td>
+			<td width="33%">使用 Flutter 开发的开发者工具集：命令速查与开发工具</td>
+			<td width="33%">使用 Flutter 开发的工程人员计算工具集</td>
 		</tr>
 		<tr>
-			<td width="25%"><img src="images/app/magic-tools-taro.jpg" width="90%" title="magic-tools-taro" /></td>
-			<td width="25%"><img src="images/app/network-assistant.png" width="90%" title="network-assistant" /></td>
-			<td width="25%"><img src="images/app/perler-beads-assistant.png" width="90%" title="perler-beads-assistant" /></td>
+			<td width="33%"><img src="images/app/free-clac.png" width="90%" title="free-clac" /></td>
+			<td width="33%"><img src="images/app/magic-tools-taro.jpg" width="90%" title="magic-tools-taro" /></td>
+			<td width="33%"><img src="images/app/network-assistant.png" width="90%" title="network-assistant" /></td>
 		</tr>
 		<tr>
-			<td width="25%"><a href="https://freewu.github.io/magic-tools-taro/">magic-tools-taro</a></td>
-			<td width="25%"><a href="https://freewu.github.io/network-assistant/">network-assistant</a></td>
-			<td width="25%"><a href="https://freewu.github.io/perler-beads-assistant/">perler-beads-assistant</a></td>
+			<td width="33%"><a href="https://freewu.github.io/free-clac/">free-clac</a></td>
+			<td width="33%"><a href="https://freewu.github.io/magic-tools-taro/">magic-tools-taro</a></td>
+			<td width="33%"><a href="https://freewu.github.io/network-assistant/">network-assistant</a></td>
 		</tr>
 		<tr>
-			<td width="25%">使用 Taro 4 + React + TypeScript 开发的常用工具应用合集</td>
-			<td width="25%">使用 Flutter 开发的网络工程师工具集：离线命令速查与子网计算</td>
-			<td width="25%">使用 Flutter 开发的拼豆助手：拼豆图纸生成、拼豆色卡与历史记录</td>
+			<td width="33%">使用 Flutter 开发的高级科学计算器</td>
+			<td width="33%">使用 Taro 4 + React + TypeScript 开发的常用工具应用合集</td>
+			<td width="33%">使用 Flutter 开发的网络工程师工具集：离线命令速查与子网计算</td>
 		</tr>
 		<tr>
-			<td width="25%"><img src="images/app/algorithm-assistant.png" width="90%" title="algorithm-assistant" /></td>
-			<td width="25%"><img src="images/app/media-assistant.png" width="90%" title="media-assistant" /></td>
+			<td width="33%"><img src="images/app/perler-beads-assistant.png" width="90%" title="perler-beads-assistant" /></td>
+			<td width="33%"><img src="images/app/algorithm-assistant.png" width="90%" title="algorithm-assistant" /></td>
+			<td width="33%"><img src="images/app/media-assistant.png" width="90%" title="media-assistant" /></td>
 		</tr>
 		<tr>
-			<td width="25%"><a href="https://freewu.github.io/algorithm-assistant/">algorithm-assistant</a></td>
-			<td width="25%"><a href="https://freewu.github.io/media-assistant/">media-assistant</a></td>
+			<td width="33%"><a href="https://freewu.github.io/perler-beads-assistant/">perler-beads-assistant</a></td>
+			<td width="33%"><a href="https://freewu.github.io/algorithm-assistant/">algorithm-assistant</a></td>
+			<td width="33%"><a href="https://freewu.github.io/media-assistant/">media-assistant</a></td>
 		</tr>
 		<tr>
-			<td width="25%">使用 Flutter 开发的算法助手：可交互算法演示与多语言代码模板</td>
-			<td width="25%">使用 Flutter + FFmpeg 开发的影音助手：本地视频、音频、图片处理工具集</td>
+			<td width="33%">使用 Flutter 开发的拼豆助手：拼豆图纸生成、拼豆色卡与历史记录</td>
+			<td width="33%">使用 Flutter 开发的算法助手：可交互算法演示与多语言代码模板</td>
+			<td width="33%">使用 Flutter + FFmpeg 开发的影音助手：本地视频、音频、图片处理工具集</td>
 		</tr>
   </tbody>
 </table>
