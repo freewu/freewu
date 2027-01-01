@@ -39,6 +39,19 @@
 ### Contributions In The last year
  ![github contribution grid snake animation](https://raw.githubusercontent.com/freewu/freewu/output/github-contribution-grid-snake.svg) 
 
+<!-- YEAR_REPORT:START -->
+### GitHub 年度报告
+<p align="center">
+  <a href="reports/freewu-2026-github-report.md">
+    <img src="images/report/freewu-2026-poster.png" width="70%" alt="freewu 2026 GitHub 年度贡献报告" title="freewu 2026 GitHub 年度贡献报告" />
+  </a>
+  <br />
+  <a href="reports/freewu-2026-github-report.md"><strong>freewu · 2026 年度 GitHub 贡献报告</strong></a>
+  <br />
+  <sub>由 <a href="https://freewu.github.io/github-stat-skill/">github-stat-skill</a> 自动生成 · 每年 12-31 23:00 (UTC) 定时更新</sub>
+</p>
+<!-- YEAR_REPORT:END -->
+
 ### Projects
 <table border="0">
 	<tbody>

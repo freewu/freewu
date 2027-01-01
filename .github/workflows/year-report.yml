@@ -1,0 +1,119 @@
+name: generate yearly github report
+
+on:
+  schedule:
+    # 每年 12-31 23:00 (UTC) 定时生成年度报告
+    - cron: "0 23 31 12 *"
+  workflow_dispatch:
+    inputs:
+      year:
+        description: "统计年份（留空则使用当前 UTC 年份）"
+        required: false
+        default: ""
+
+permissions:
+  contents: write
+
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+
+    steps:
+      - name: Checkout profile repo
+        uses: actions/checkout@v4
+
+      - name: Setup Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Checkout github-stat-skill
+        uses: actions/checkout@v4
+        with:
+          repository: freewu/github-stat-skill
+          ref: main
+          path: .stat-skill
+
+      - name: Generate report (md + png)
+        id: gen
+        env:
+          STAT_TOKEN: ${{ secrets.STAT_TOKEN || secrets.GITHUB_TOKEN }}
+          STAT_USER: ${{ github.repository_owner }}
+          INPUT_YEAR: ${{ inputs.year }}
+        run: |
+          set -euo pipefail
+          YEAR="${INPUT_YEAR:-$(date -u +%Y)}"
+          echo "year=$YEAR" >> "$GITHUB_OUTPUT"
+          rm -rf dist && mkdir -p dist
+          python .stat-skill/scripts/github_year_report.py \
+            --user "$STAT_USER" \
+            --year "$YEAR" \
+            --formats md,png \
+            --out dist \
+            --token "$STAT_TOKEN"
+
+      - name: Collect artifacts
+        env:
+          YEAR: ${{ steps.gen.outputs.year }}
+          USER: ${{ github.repository_owner }}
+        run: |
+          set -euo pipefail
+          mkdir -p images/report reports
+          cp "dist/${USER}-${YEAR}-poster.png" "images/report/${USER}-${YEAR}-poster.png"
+          cp "dist/${USER}-${YEAR}-github-report.md" "reports/${USER}-${YEAR}-github-report.md"
+          ls -la images/report reports
+          # 清掉中间产物与脚本仓库，避免被提交进 profile 仓库
+          rm -rf dist .stat-skill
+
+      - name: Update README report block
+        env:
+          YEAR: ${{ steps.gen.outputs.year }}
+          USER: ${{ github.repository_owner }}
+        run: |
+          set -euo pipefail
+          python - <<'PY'
+          import os, re, pathlib
+
+          year = os.environ["YEAR"]
+          user = os.environ["USER"]
+          readme = pathlib.Path("README.md")
+          text = readme.read_text(encoding="utf-8")
+
+          block = f"""<!-- YEAR_REPORT:START -->
+          ### GitHub 年度报告
+          <p align="center">
+            <a href="reports/{user}-{year}-github-report.md">
+              <img src="images/report/{user}-{year}-poster.png" width="70%" alt="{user} {year} GitHub 年度贡献报告" title="{user} {year} GitHub 年度贡献报告" />
+            </a>
+            <br />
+            <a href="reports/{user}-{year}-github-report.md"><strong>{user} · {year} 年度 GitHub 贡献报告</strong></a>
+            <br />
+            <sub>由 <a href="https://freewu.github.io/github-stat-skill/">github-stat-skill</a> 自动生成 · 每年 12-31 23:00 (UTC) 定时更新</sub>
+          </p>
+          <!-- YEAR_REPORT:END -->"""
+
+          pattern = re.compile(
+              r"<!-- YEAR_REPORT:START -->.*?<!-- YEAR_REPORT:END -->", re.S
+          )
+          if pattern.search(text):
+              text = pattern.sub(lambda _: block, text, count=1)
+          else:
+              raise SystemExit("README.md 缺少 YEAR_REPORT 标记块")
+          readme.write_text(text.replace("\r\n", "\n"), encoding="utf-8", newline="\n")
+          PY
+
+      - name: Commit and push
+        env:
+          YEAR: ${{ steps.gen.outputs.year }}
+        run: |
+          set -euo pipefail
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          if git diff --cached --quiet; then
+            echo "no changes to commit"
+            exit 0
+          fi
+          git commit -m "docs: 更新 ${YEAR} 年度 GitHub 贡献报告"
+          git push
