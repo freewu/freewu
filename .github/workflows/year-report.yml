@@ -28,6 +28,27 @@ jobs:
         with:
           python-version: "3.12"
 
+      - name: Install CJK fonts
+        run: |
+          set -euo pipefail
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq fonts-noto-cjk fonts-wqy-zenhei
+          fc-cache -f >/dev/null
+          # 把海报字体栈里的中文字体名映射到 Noto CJK，避免中文渲染成方块
+          sudo tee /etc/fonts/conf.d/99-cjk-alias.conf >/dev/null <<'XML'
+          <?xml version="1.0"?>
+          <!DOCTYPE fontconfig SYSTEM "fonts.dtd">
+          <fontconfig>
+            <alias><family>Microsoft YaHei</family><prefer><family>Noto Sans CJK SC</family></prefer></alias>
+            <alias><family>PingFang SC</family><prefer><family>Noto Sans CJK SC</family></prefer></alias>
+            <alias><family>Hiragino Sans GB</family><prefer><family>Noto Sans CJK SC</family></prefer></alias>
+            <alias><family>sans-serif</family><prefer><family>Noto Sans CJK SC</family></prefer></alias>
+          </fontconfig>
+          XML
+          fc-cache -f >/dev/null
+          echo "installed CJK fonts:" && fc-list :lang=zh | wc -l
+          fc-match "Microsoft YaHei"
+
       - name: Checkout github-stat-skill
         uses: actions/checkout@v4
         with:
