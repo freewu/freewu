@@ -117,15 +117,33 @@
 		</tr>
 		<tr>
 			<td><img src="images/media-assistant.png" title="media-assistant" /></td>
-			<td></td>
+			<td><img src="images/screen-splitter.png" title="screen-splitter" /></td>
 		</tr>
 		<tr>
 			<td><a href="https://freewu.github.io/media-assistant/">media-assistant</a></td>
-			<td></td>
+			<td><a href="https://freewu.github.io/screen-splitter/">screen-splitter</a></td>
 		</tr>
 		<tr>
 			<td>使用 Flutter + FFmpeg 开发的影音助手：本地视频、音频、图片处理工具集</td>
-			<td></td>
+			<td>使用 Rust 开发的分屏应用</td>
+		</tr>
+	</tbody>
+</table>
+
+### Skills
+<table>
+	<tbody>
+		<tr>
+			<td width="50%"><img src="images/skill/github-stat-skill.png" width="90%" title="github-stat-skill" /></td>
+			<td width="50%"><img src="images/skill/desktop-pet-skill.png" width="90%" title="desktop-pet-skill" /></td>
+		</tr>
+		<tr>
+			<td width="50%"><a href="https://freewu.github.io/github-stat-skill/">github-stat-skill</a></td>
+			<td width="50%"><a href="https://freewu.github.io/desktop-pet-skill/">desktop-pet-skill</a></td>
+		</tr>
+		<tr>
+			<td width="50%">输入 GitHub 账号（可指定年份）自动统计全年提交、代码增删、贡献日历、语言分布，生成 Markdown 年度报告与数据海报 PNG 的 Agent Skill</td>
+			<td width="50%">输入一句角色描述（可附参考图）尥化 8×9 精灵表桌面宠物（pet.json + spritesheet.webp）的 Agent Skill</td>
 		</tr>
 	</tbody>
 </table>
